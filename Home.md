@@ -1,4 +1,4 @@
-Welcome to the codetoddlers wiki!
+Welcome to the programming wiki!
 
 URL
 ---
